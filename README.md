@@ -1,0 +1,1 @@
+# An-lise-de-Sentimentos-Azure-AI---Digital-Inteligence-Organization
